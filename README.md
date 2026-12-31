@@ -9,5 +9,5 @@ AVENOR — Beyond The Visual.
 
 Here's the link for our website. Have a look!
 
-tryavenor.online
+http://tryavenor.online/
 
