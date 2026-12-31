@@ -9,4 +9,5 @@ AVENOR — Beyond The Visual.
 
 Here's the link for our website. Have a look!
 
-https://zeus495.github.io/Avenor---Beyond-The-Visual/
+tryavenor.online
+
